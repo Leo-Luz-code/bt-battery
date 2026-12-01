@@ -1,0 +1,12 @@
+[Unit]
+Description=Monitor de Bateria de Fone Bluetooth (CLI/Daemon)
+After=bluetooth.target graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/bt-battery --daemon --interval 15
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

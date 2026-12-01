@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.bt-battery-monitor" path="/org/gnome/shell/extensions/bt-battery-monitor/">
+    <key name="show-percent-in-bar" type="b">
+      <default>false</default>
+      <summary>Mostrar porcentagem na barra superior</summary>
+      <description>Exibe a porcentagem da bateria ao lado do ícone do fone na barra superior.</description>
+    </key>
+    <key name="notifications-enabled" type="b">
+      <default>true</default>
+      <summary>Notificações de bateria</summary>
+      <description>Envia notificações ao conectar o fone ou quando a bateria estiver baixa.</description>
+    </key>
+  </schema>
+</schemalist>
