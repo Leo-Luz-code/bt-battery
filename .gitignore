@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# GNOME Shell compiled schemas & packaged extension artifacts
+gnome-extension/*/schemas/gschemas.compiled
+*.shell-extension.zip
+
+# Editors & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store

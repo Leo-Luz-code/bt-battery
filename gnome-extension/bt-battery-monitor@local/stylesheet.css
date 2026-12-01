@@ -1,0 +1,31 @@
+.bt-battery-box {
+    spacing: 4px;
+}
+
+.bt-battery-panel-label {
+    font-size: 0.9em;
+    font-weight: 600;
+}
+
+.bt-battery-icon-disconnected {
+    opacity: 0.5;
+}
+
+.bt-battery-icon-low {
+    color: #f6d32d;
+}
+
+.bt-battery-icon-critical {
+    color: #e01b24;
+}
+
+.bt-battery-tooltip {
+    background-color: rgba(30, 30, 30, 0.94);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.95em;
+    font-weight: 500;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}

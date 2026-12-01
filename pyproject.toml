@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bt-battery-monitor"
+version = "1.0.0"
+description = "Monitor de bateria para fones Bluetooth (extensão GNOME Shell 46 + CLI Python via BlueZ D-Bus e UPower)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "GPL-3.0-or-later"}
+keywords = ["bluetooth", "battery", "gnome-shell", "bluez", "upower", "headset"]
+
+[project.scripts]
+bt-battery = "bt_battery.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bt_battery*"]
