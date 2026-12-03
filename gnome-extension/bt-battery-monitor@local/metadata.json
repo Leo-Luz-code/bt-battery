@@ -3,6 +3,6 @@
   "settings-schema": "org.gnome.shell.extensions.bt-battery-monitor",
   "name": "Monitor de Bateria Bluetooth",
   "description": "Mostra o ícone do fone Bluetooth na barra superior com a porcentagem da bateria ao passar o mouse e envia notificações ao conectar ou quando a bateria estiver baixa.",
-  "shell-version": ["46"],
+  "shell-version": ["46", "51"],
   "version": 1
 }
